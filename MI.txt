@@ -1,0 +1,12 @@
+Give me a project structure with additional file names for the task which is logical and follows the PHP OOP standardized requirements.
+
+how would u do the class generator? I have this base but I don't really know.
+public static function generateClasses(array $data): array {
+        $classes = [];
+        foreach ($data['classes'] as $className) {
+            $class = new SchoolClass($className);
+            $count = rand(10, 15);
+
+
+generate me an autoloadregister so I don't need so many requires in the index.php.
+
